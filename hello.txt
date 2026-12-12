@@ -1,0 +1,2 @@
+Hello World.
+This is my frst time creating a text in github repo using my terminal. I look forward to building great projects after AiCE.
